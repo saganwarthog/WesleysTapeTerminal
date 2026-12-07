@@ -1,0 +1,11 @@
+{
+  "name": "WesleysTapeTerminal",
+  "version_number": "0.2.0",
+  "website_url": "https://github.com/saganwarthog/WesleysTapeTerminal",
+  "description": "Replay Wesley Moons videotapes: TAPES lists unlocked videotapes, TAPE <name> spawns a copy to replay on the Galetry projector. Also works in chat as /tapes and /tape <name>.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "IAmBatby-LethalLevelLoader-1.7.13",
+    "Magic_Wesley-Wesleys_Moons-7.0.18"
+  ]
+}

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>WesleysTapeTerminal</AssemblyName>
+    <RootNamespace>WesleysTapeTerminal</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Version>0.2.0</Version>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <GameManaged>S:\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed</GameManaged>
+    <Profile>S:\Steam\Gale\data\lethal-company\profiles\wesly++</Profile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameManaged)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.InputSystem.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.Netcode.Runtime.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.Collections.dll" Private="false" />
+    <Reference Include="$(Profile)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(Profile)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(Profile)\BepInEx\plugins\IAmBatby-LethalLevelLoader\LethalLevelLoader.dll" Private="false" />
+    <EmbeddedResource Include="src\tapes.txt" LogicalName="tapes.txt" />
+  </ItemGroup>
+</Project>
